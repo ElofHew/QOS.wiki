@@ -70,10 +70,11 @@ pip config list
 ```bash
 pip config unset global.index-url
 ```
+
 > [!WARNING]
 >使用本命令后请重新设置镜像源，否则可能导致后续 pip 在安装包时出现错误。
 
-------
+---
 
 <div align="center">
 

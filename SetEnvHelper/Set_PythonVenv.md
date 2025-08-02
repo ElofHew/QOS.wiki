@@ -173,11 +173,7 @@ cd ~/QOS/qosvenv
 rm -rf qosvenv
 ```
 
-### 如何安装Quarter OS？
-
-请参见 [Quarter OS 安装帮助](Install_QuarterOS.md)
-
-------
+---
 
 <div align="center">
 

@@ -18,8 +18,6 @@
 
 > 注意：安装界面中，请勾选 `Add Python 3.x to PATH` 选项。
 
----
-
 ### ② （对于 Windows 10/11 用户）通过`winget`命令安装：
 
 ``` powershell
@@ -100,7 +98,7 @@ sudo apt-get install python3.12-full
 python3.12 -v
 ```
 
-------
+---
 
 <div align="center">
 
