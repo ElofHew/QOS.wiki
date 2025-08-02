@@ -2,7 +2,7 @@
 
 ## 完整安装 Python 3
 
-详见 [Python 3 安装帮助](Install_Python3.md)
+详见 [Python 3 安装帮助](Install_Python3)
 
 ## 创建虚拟环境
 
@@ -81,7 +81,7 @@ cd ~/QOS/QOS
 激活虚拟环境后，我们需要安装Quarter OS所需的Python包。
 
 > [!TIP]
-> 在进入虚拟环境前，建议根据您所在的网络环境，决定是否换源。详见 [pip换源帮助](Change_pip_Mirror.md)
+> 在进入虚拟环境前，建议根据您所在的网络环境，决定是否换源。详见 [pip换源帮助](Change_pip_Mirror)
 
 ### 激活环境法
 
