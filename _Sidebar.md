@@ -1,5 +1,7 @@
 # 目录
 
+- [主页Wiki](https://github.com/ElofHew/QOS/wiki)
+
 ## 安装配置
 
 - [安装Python3](Install_Python3)

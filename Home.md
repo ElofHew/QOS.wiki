@@ -27,6 +27,8 @@ Quarter OS 是一款基于 Python 3 的伪操作系统，简称 **QOS**，由 [E
 
 ## Wiki目录
 
+- [主页Wiki](https://github.com/ElofHew/QOS/wiki)
+
 ### 配置环境帮助文档
 
 - [安装Python3](Install_Python3)
