@@ -1,0 +1,1 @@
+&copy; 2025 [Oak Studio](https://os.drevan.xyz/). All rights reserved.

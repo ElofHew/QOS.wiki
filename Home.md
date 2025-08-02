@@ -2,8 +2,6 @@
 
 # Quarter OS
 
-![QuarterOS Logo](img/logo_b.png)
-
 A Professional **Fake-OS** Powered by Python 3
 
 ![GitHub Repo Size](https://img.shields.io/github/repo-size/ElofHew/QOS)
@@ -25,15 +23,20 @@ Quarter OS 是一款基于 Python 3 的伪操作系统，简称 **QOS**，由 [E
 
 &copy; 2025 [Oak Studio](https://t.me/oakstd) 版权所有。
 
-## 一、配置Quarter OS
+## Wiki目录
 
-详见 [Quarter OS 快速使用指南](docs/UserHelper/Quick_Use.md)
+### 配置环境帮助文档
 
-## 二、简单方法
+- [安装Python3](https://github.com/ElofHew/QOS/wiki/Install_Python3)
+- [配置虚拟环境](https://github.com/ElofHew/QOS/wiki/Set_PythonVenv)
+- [更换pip镜像源](https://github.com/ElofHew/QOS/wiki/Change_pip_Mirror)
 
-安装好Python 3.10及以上版本后，**可以直接在常规命令行中运行** `run.py` （Windows使用PowerShell，Linux/macOS使用自带的终端）
+### 用户使用帮助文档
 
-## 三、补充说明
+- [快速入门](https://github.com/ElofHew/QOS/wiki/Quick_Use)
+- [激活帮助](https://github.com/ElofHew/QOS/wiki/Activate_QOS)
+
+## 补充说明
 
 Quarter OS 当前版本处于开发阶段（Alpha），功能不完善，如有bug或建议，欢迎提交 issue。
 
@@ -45,6 +48,6 @@ Quarter OS 当前版本处于开发阶段（Alpha），功能不完善，如有b
 
 Writen by [ElofHew](https://github.com/ElofHew).
 
-&copy; 2025 [Oak Studio](https://t.me/oakstd). All rights reserved.
+&copy; 2025 [Oak Studio](https://os.drevan.xyz/). All rights reserved.
 
 </div>
