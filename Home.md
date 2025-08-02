@@ -29,15 +29,15 @@ Quarter OS 是一款基于 Python 3 的伪操作系统，简称 **QOS**，由 [E
 
 ### 配置环境帮助文档
 
-- [安装Python3](https://github.com/ElofHew/QOS/wiki/Install_Python3)
-- [配置虚拟环境](https://github.com/ElofHew/QOS/wiki/Set_PythonVenv)
-- [更换pip镜像源](https://github.com/ElofHew/QOS/wiki/Change_pip_Mirror)
+- [安装Python3](Install_Python3)
+- [配置虚拟环境](Set_PythonVenv)
+- [更换pip镜像源](Change_pip_Mirror)
 
 ### 用户使用帮助文档
 
-- [快速入门](https://github.com/ElofHew/QOS/wiki/Quick_Use)
-- [激活帮助](https://github.com/ElofHew/QOS/wiki/Activate_QOS)
-- [命令帮助](https://github.com/ElofHew/QOS/wiki/Command_Help)
+- [快速入门](Quick_Use)
+- [激活帮助](Activate_QOS)
+- [命令帮助](Command_Help)
 
 ## 补充说明
 
