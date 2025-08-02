@@ -14,11 +14,11 @@
 
 ### ① 安装Python 3.10及以上版本
 
-请详阅 [Python3 安装帮助](../SetEnvHelper/Install_Python3.md)
+请详阅 [Python3 安装帮助](Install_Python3.md)
 
 ### ② 配置一个Python虚拟环境
 
-请详阅 [Python虚拟环境帮助](../SetEnvHelper/Set_PythonVenv.md)
+请详阅 [Python虚拟环境帮助](Set_PythonVenv.md)
 
 ### ③ 激活虚拟环境
 
@@ -43,7 +43,7 @@ pip install -r requirements.txt
 ```
 
 > [!TIP]
-> 如果你所在地区访问pypi官方源的速度较慢，可以尝试换源，详阅 [pip换源帮助](../SetEnvHelper/Change_pip_Mirror.md)
+> 如果你所在地区访问pypi官方源的速度较慢，可以尝试换源，详阅 [pip换源帮助](Change_pip_Mirror.md)
 
 ### ⑤ 在虚拟环境中运行Quarter OS
 

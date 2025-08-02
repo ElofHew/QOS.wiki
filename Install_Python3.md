@@ -10,9 +10,9 @@
 
 ### ① 前往 [Python 官网](https://www.python.org/downloads/) 或 [阿里云镜像源](https://mirrors.aliyun.com/python-release/) 下载 `exe` 或 `msi` 安装包。
 
-![Python 下载页面](../img/pythonorg.png)
+![Python 下载页面](img/pythonorg.png)
 
-![阿里云镜像源](../img/aliyunwin.png)
+![阿里云镜像源](img/aliyunwin.png)
 
 下载完成后直接安装即可。
 
@@ -29,7 +29,7 @@ winget install --id Python.Python.3.12 --source winget --scope machine
 
 ### ③ （对于 Windows 10/11 用户）直接在Microsoft Store搜索 `Python 3` 安装。
 
-![Python 3 安装](../img/msstore.png)
+![Python 3 安装](img/msstore.png)
 
 ## 对于 macOS 用户
 
@@ -37,9 +37,9 @@ winget install --id Python.Python.3.12 --source winget --scope machine
 
 ### ① 前往 [Python 官网](https://www.python.org/downloads/) 或 [阿里云镜像源](https://mirrors.aliyun.com/python-release/) 下载 `dmg` 安装包。
 
-![Python 下载页面](../img/pythonorg.png)
+![Python 下载页面](img/pythonorg.png)
 
-![阿里云镜像源](../img/aliyunmac.png)
+![阿里云镜像源](img/aliyunmac.png)
 
 ### ② 或者使用 Homebrew 安装 Python3：
 

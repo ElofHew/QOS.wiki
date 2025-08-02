@@ -8,7 +8,7 @@
 
 您可以在Quarter OS官网的 [获取激活码页面](https://os.drevan.xyz/qos/activate/) 获取激活码。
 
-![获取激活码](../img/activate_qos.png)
+![获取激活码](img/activate_qos.png)
 
 ### 不同版本说明
 
