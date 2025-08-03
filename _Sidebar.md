@@ -1,6 +1,7 @@
 # 目录
 
-- [主页Wiki](https://github.com/ElofHew/QOS/wiki)
+- [主页Wiki (GitHub)](https://github.com/ElofHew/QOS/wiki)
+- [主页Wiki (Gitee)](https://gitee.com/ElofHew/QOS/wikis/Home)
 
 ## 安装配置
 
